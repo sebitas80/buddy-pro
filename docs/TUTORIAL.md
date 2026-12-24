@@ -9,7 +9,7 @@ This walks you from install to a buddy that talks back. It takes about five minu
 In a Claude Code terminal session:
 
 ```
-/plugin install buddy-pro --marketplace santutu-max/buddy-pro
+/plugin install buddy-pro --marketplace sebitas80/buddy-pro
 ```
 
 Answer `y`, then choose the user scope. If the next step says `Unknown command`, run `/reload-plugins`.

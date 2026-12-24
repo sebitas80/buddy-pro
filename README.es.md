@@ -3,7 +3,7 @@
 [English](README.md) · **Español**
 
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
-[![Estrellas](https://img.shields.io/github/stars/santutu-max/buddy-pro?style=social)](https://github.com/santutu-max/buddy-pro/stargazers)
+[![Estrellas](https://img.shields.io/github/stars/sebitas80/buddy-pro?style=social)](https://github.com/sebitas80/buddy-pro/stargazers)
 
 Buddies personalizados para Claude Code. Describes una criatura con tus palabras, la ves nacer y se queda junto a la barra de texto, donde reacciona a lo que escribes y a lo que responde Claude.
 
@@ -44,7 +44,7 @@ Y el nacimiento, golpe a golpe (el real está animado en un panel):
 En una sesión de Claude Code en la terminal:
 
 ```
-/plugin install buddy-pro --marketplace santutu-max/buddy-pro
+/plugin install buddy-pro --marketplace sebitas80/buddy-pro
 ```
 
 Responde `y` a "Add marketplace?" y elige un ámbito (el de usuario lo deja en todas tus sesiones).
@@ -52,10 +52,10 @@ Responde `y` a "Add marketplace?" y elige un ámbito (el de usuario lo deja en t
 Desde una consola:
 
 ```
-claude plugin install buddy-pro --marketplace santutu-max/buddy-pro
+claude plugin install buddy-pro --marketplace sebitas80/buddy-pro
 ```
 
-En la aplicación de escritorio, donde `/plugin` no funciona: pulsa **+** junto a la barra de texto, luego **Plugins**, **Add marketplace** con `santutu-max/buddy-pro`, y después **Add plugin**.
+En la aplicación de escritorio, donde `/plugin` no funciona: pulsa **+** junto a la barra de texto, luego **Plugins**, **Add marketplace** con `sebitas80/buddy-pro`, y después **Add plugin**.
 
 Si justo después de instalar `/buddy-pro` dice `Unknown command`, ejecuta `/reload-plugins` o reinicia Claude Code.
 
