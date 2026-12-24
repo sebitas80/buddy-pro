@@ -1,0 +1,10 @@
+{
+  "name": "buddy-pro",
+  "version": "0.1.0",
+  "description": "Create custom terminal buddies by describing them: the description only draws the look, rarity comes from stats and detail. / Crea buddies personalizados describiéndolos: la descripción solo dibuja el aspecto, la rareza sale de las stats y el detalle.",
+  "author": { "name": "santutu-max" },
+  "homepage": "https://github.com/santutu-max/buddy-pro",
+  "repository": "https://github.com/santutu-max/buddy-pro",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

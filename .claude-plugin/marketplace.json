@@ -1,0 +1,11 @@
+{
+  "name": "buddy-pro",
+  "owner": { "name": "santutu-max" },
+  "plugins": [
+    {
+      "name": "buddy-pro",
+      "source": "./",
+      "description": "Custom buddies for Claude Code: describe one, watch it hatch, and it reacts to what you type. / Buddies personalizados: descríbelo, míralo nacer y reacciona a lo que escribes."
+    }
+  ]
+}
