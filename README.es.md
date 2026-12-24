@@ -2,6 +2,9 @@
 
 [English](README.md) · **Español**
 
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
+[![Estrellas](https://img.shields.io/github/stars/santutu-max/buddy-pro?style=social)](https://github.com/santutu-max/buddy-pro/stargazers)
+
 Buddies personalizados para Claude Code. Describes una criatura con tus palabras, la ves nacer y se queda junto a la barra de texto, donde reacciona a lo que escribes y a lo que responde Claude.
 
 - **Tú describes solo el aspecto.** La descripción únicamente dibuja el buddy. Palabras como "legendario" o "100 en todo" no cambian nada: las stats las tira el código del plugin.
@@ -12,6 +15,29 @@ Buddies personalizados para Claude Code. Describes una criatura con tus palabras
 - **Se guardan entre sesiones.** Hasta 50 buddies.
 
 > Es un plugin independiente. No es el `/buddy` oficial y no lo modifica.
+
+## Cómo se ve
+
+Un ejemplo inventado de un buddy junto a tu barra de texto, con su burbuja:
+
+```
+                                 ╭────────────────────────────────╮
+                                 │ Ese test pasó... sospechoso.   │
+                                 ╰────────────────────────────────╯
+   /\_/\
+  ( o.o )   ❯ corre los tests otra vez
+   > ^ <
+  Zorro ★★★
+```
+
+Y el nacimiento, golpe a golpe (el real está animado en un panel):
+
+```
+ rueda           se bambolea     se agrieta, sube el brillo   estalla y salta
+  .-----.         .-----.         .-----.                       *  +  .
+ (       )       (       )       ( /\/\  )                     /\_/\  ★ ★ ★
+  '-----'         '-----'         '-----'                     ( o.o )  ¡Raro!
+```
 
 ## Instalación
 
@@ -110,6 +136,10 @@ El buddy aparece a la derecha de la barra de texto donde Claude Code tiene sitio
 claude plugin update buddy-pro
 claude plugin uninstall buddy-pro
 ```
+
+## Contribuir
+
+Ideas, errores y traducciones son bienvenidos, mira [CONTRIBUTING.md](CONTRIBUTING.md). Si buddy-pro te sacó una sonrisa, una estrella en el repositorio ayuda a que otros lo encuentren.
 
 ## Licencia
 

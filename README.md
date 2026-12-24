@@ -2,6 +2,9 @@
 
 **English** · [Español](README.es.md)
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/santutu-max/buddy-pro?style=social)](https://github.com/santutu-max/buddy-pro/stargazers)
+
 Custom buddies for Claude Code. Describe a creature in plain words, watch it hatch, and keep it next to your prompt box, where it reacts to what you type and to what Claude answers.
 
 - **You describe the look, nothing else.** The description only draws the buddy. Words like "legendary" or "100 in everything" change nothing: stats are rolled by the plugin's code.
@@ -12,6 +15,29 @@ Custom buddies for Claude Code. Describe a creature in plain words, watch it hat
 - **Saved between sessions.** Up to 50 buddies.
 
 > This is an independent plugin. It is not the official `/buddy` and does not change it.
+
+## What it looks like
+
+A made-up example of a buddy beside your prompt, with its speech bubble:
+
+```
+                                 ╭────────────────────────────────╮
+                                 │ That test passed... suspicious.│
+                                 ╰────────────────────────────────╯
+   /\_/\
+  ( o.o )   ❯ run the tests again
+   > ^ <
+  Fox ★★★
+```
+
+And the hatch, one beat at a time (the real one is animated in a pane):
+
+```
+ rolls in        wobbles         cracks, glow climbs   bursts, hops out
+  .-----.         .-----.         .-----.                 *  +  .
+ (       )       (       )       ( /\/\  )               /\_/\  ★ ★ ★
+  '-----'         '-----'         '-----'               ( o.o )  Rare!
+```
 
 ## Install
 
@@ -111,6 +137,10 @@ The buddy sits to the right of the prompt box where Claude Code has room for it 
 claude plugin update buddy-pro
 claude plugin uninstall buddy-pro
 ```
+
+## Contributing
+
+Ideas, bug reports and translations are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). If buddy-pro made you smile, a star on the repository helps others find it.
 
 ## License
 
