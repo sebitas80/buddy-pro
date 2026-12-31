@@ -1,6 +1,7 @@
 {
   "name": "buddy-pro",
   "owner": { "name": "sebitas80" },
+  "description": "Custom buddies for Claude Code. / Buddies personalizados para Claude Code.",
   "plugins": [
     {
       "name": "buddy-pro",
