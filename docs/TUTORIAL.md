@@ -31,7 +31,7 @@ A pane opens and the hatch begins:
 
 Only the look comes from your words. Try detailed descriptions: *"a samurai fox with a paper umbrella and a katana"* gives the drawing more to work with than *"a fox"*, and more detail raises the rarity score.
 
-> Creating a buddy while another one is hatching answers "Espera: ya hay un buddy naciendo". Wait for the first one to finish.
+> Creating a buddy while another one is hatching answers "Wait: a buddy is already hatching". Wait for the first one to finish.
 
 ## 3. Meet it
 
@@ -51,13 +51,13 @@ If you see no buddy beside the prompt, your window may be too narrow. Widen it, 
 
 The pane shows your active buddy with its drawing, its five stats and its detail bar, then:
 
-- **Acariciar** (pet): hearts rise and your buddy answers.
-- **Your buddies**: one row each, with a button to choose it and a **Borrar** (delete) button.
-- **Ninguno**: no buddy beside the prompt.
-- **Borrar todos**: delete everything.
-- **Comandos**: the full list of commands.
+- **Pet**: hearts rise and your buddy answers.
+- **Your buddies**: one row each, with a button to choose it and a **Delete** button.
+- **None**: no buddy beside the prompt.
+- **Delete all**: delete everything.
+- **Commands**: the full list of commands.
 
-The interface text is Spanish for now. The labels are short: *Acariciar* = Pet, *Borrar* = Delete, *Ninguno* = None, *Seguro* = Sure.
+The interface follows your language (English or Spanish). See [Language](../README.md#language) to choose it yourself.
 
 ## 5. Choose between buddies
 
@@ -71,7 +71,7 @@ The number is its place in the list shown in the menu. The newest buddy is last.
 
 ## 6. Delete buddies
 
-In the menu, press **Borrar** next to a buddy. The button changes to **¿Seguro? Pulsa otra vez** (Sure? Press again). Press it again within four seconds to delete, or wait and it disarms itself.
+In the menu, press **Delete** next to a buddy. The button changes to **Sure? Press again**. Press it again within four seconds to delete, or wait and it disarms itself.
 
 From the command line:
 
@@ -108,9 +108,9 @@ Open the menu and look at the bars:
 | No buddy beside the prompt | Widen the window, check `/buddy-pro-none` was not run, and choose one in the menu. |
 | The buddy never speaks | It stays silent when it has nothing to say. It also skips a comment while the previous one is still being written. |
 | A drawing came out broken or cut | Create it again with the same description, or delete it. |
-| Stuck on "ya hay un buddy naciendo" | Wait for the hatch to end. If it never does, run `/reload-plugins`. |
+| Stuck on "a buddy is already hatching" | Wait for the hatch to end. If it never does, run `/reload-plugins`. |
 
 ## Next
 
 - [README](../README.md) for the full reference, cost and privacy notes.
-- Found a bug or want to translate the interface? Open an issue or a pull request on the repository.
+- Found a bug or want to add a language? Open an issue or a pull request on the repository.

@@ -13,6 +13,7 @@ Custom buddies for Claude Code. Describe a creature in plain words, watch it hat
 - **A buddy next to the prompt box** that comments on your messages and on Claude's answers, each in a voice set by its best stat.
 - **A menu to choose, delete and pet** your buddies, plus a line in the status bar: `buddy-pro: Pikachu · Rare`.
 - **Saved between sessions.** Up to 50 buddies.
+- **English and Spanish.** It follows your language on its own.
 
 > This is an independent plugin. It is not the official `/buddy` and does not change it.
 
@@ -86,6 +87,12 @@ Type `/buddy-pro` and the typeahead lists them all.
 
 Words that name an action (`help`, `list`, `delete`, `use`, `clear`...) are never taken as a description. To create a buddy with one of those words, use `/buddy-pro-new`.
 
+## Language
+
+The menu, the messages and the buddies' lines come in English and Spanish. On `auto` (the default) buddy-pro uses the `language` set for Claude Code; with none set, your system's locale; and English otherwise. Any language other than Spanish shows in English.
+
+To choose one yourself, set **Language / Idioma** to `en` or `es` in `/config`. After changing the Claude Code language, run `/reload-plugins`.
+
 ## How rarity works
 
 Each buddy gets five stats (Debugging, Patience, Chaos, Wisdom, Snark), each rolled from 1 to 100 in code. Its **detail** (0 to 20) is measured from the drawing itself: more different characters and more lines score higher.
@@ -127,7 +134,7 @@ The buddy sits to the right of the prompt box where Claude Code has room for it 
 
 - It is a companion, not a tool: it never edits files or runs commands.
 - Reactions see your messages and Claude's final answers, not tool calls or file contents.
-- The interface text and the buddies' lines are in Spanish for now. Translating them is a good first contribution.
+- The interface comes in English and Spanish only. Adding another language is a good first contribution.
 - The drawing is made by a model, so quality varies. Try the same description again for a different one.
 - Up to 50 buddies are kept; the oldest are dropped.
 

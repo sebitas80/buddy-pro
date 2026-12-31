@@ -1,10 +1,25 @@
 {
   "name": "buddy-pro",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Create custom terminal buddies by describing them: the description only draws the look, rarity comes from stats and detail. / Crea buddies personalizados describiéndolos: la descripción solo dibuja el aspecto, la rareza sale de las stats y el detalle.",
-  "author": { "name": "sebitas80" },
+  "author": {
+    "name": "sebitas80"
+  },
   "homepage": "https://github.com/sebitas80/buddy-pro",
   "repository": "https://github.com/sebitas80/buddy-pro",
   "license": "MIT",
-  "types": "./types/index.d.ts"
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language / Idioma",
+      "description": "auto follows your Claude Code or system language. / auto sigue el idioma de Claude Code o del sistema.",
+      "options": [
+        "auto",
+        "en",
+        "es"
+      ],
+      "default": "auto"
+    }
+  }
 }

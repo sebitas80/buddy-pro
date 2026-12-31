@@ -57,6 +57,8 @@ El panel muestra tu buddy activo con su dibujo, sus cinco stats y su barra de de
 - **Borrar todos**: borra todo.
 - **Comandos**: la lista completa de comandos.
 
+La interfaz sigue tu idioma (español o inglés). Mira [Idioma](../README.es.md#idioma) para elegirlo tú.
+
 ## 5. Elegir entre buddies
 
 Pulsa la fila de un buddy en el menú, o usa su número:

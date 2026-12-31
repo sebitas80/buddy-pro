@@ -4,7 +4,7 @@
 
 Thanks for helping. The easiest ways in:
 
-- **Translate the interface.** The menu, messages and the buddies' lines are in Spanish. Everything lives in `hooks/register.tsx`: the `COMMANDS` and `HELP` text, the `REACTIONS` and `LINES` tables, and the strings in the menu. A pull request that adds English (or any language) is very welcome.
+- **Add a language.** Every word the person reads is in `hooks/texts.ts`, one table per language (English and Spanish so far). Copy a table, translate it, add its code to `Lang` and to the `language` options in `.claude-plugin/plugin.json`, and teach `langOf` to recognise it.
 - **Report a bug.** Open an issue with what you typed, what you expected, and what happened. Text shown in grey under the message after a failure helps a lot.
 - **Suggest an idea.** New voices for reactions, more hatch scenes, species hints, anything.
 
@@ -20,7 +20,7 @@ Check it before sending: `claude plugin validate /path/to/buddy-pro`.
 
 Gracias por ayudar. Las formas más fáciles de empezar:
 
-- **Traducir la interfaz.** El menú, los mensajes y las frases de los buddies están en español. Todo está en `hooks/register.tsx`: los textos `COMMANDS` y `HELP`, las tablas `REACTIONS` y `LINES`, y los textos del menú. Un pull request que añada inglés (u otro idioma) es muy bienvenido.
+- **Añadir un idioma.** Todo el texto que se lee está en `hooks/texts.ts`, una tabla por idioma (de momento español e inglés). Copia una tabla, tradúcela, añade su código a `Lang` y a las opciones de `language` en `.claude-plugin/plugin.json`, y enseña a `langOf` a reconocerlo.
 - **Reportar un error.** Abre un issue con lo que escribiste, lo que esperabas y lo que pasó. El texto gris bajo el mensaje tras un fallo ayuda mucho.
 - **Proponer una idea.** Voces nuevas para las reacciones, más escenas de nacimiento, lo que se te ocurra.
 

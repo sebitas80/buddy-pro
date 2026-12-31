@@ -13,6 +13,7 @@ Buddies personalizados para Claude Code. Describes una criatura con tus palabras
 - **Un buddy junto a la barra de texto** que comenta tus mensajes y las respuestas de Claude, cada uno con una voz que depende de su stat más alta.
 - **Un menú para elegir, borrar y acariciar** a tus buddies, y una línea en la barra de estado: `buddy-pro: Pikachu · Raro`.
 - **Se guardan entre sesiones.** Hasta 50 buddies.
+- **Español e inglés.** Sigue tu idioma solo.
 
 > Es un plugin independiente. No es el `/buddy` oficial y no lo modifica.
 
@@ -86,6 +87,12 @@ Escribe `/buddy-pro` y el autocompletado los lista todos.
 
 Las palabras que nombran una acción (`help`, `list`, `delete`, `use`, `clear`...) nunca se toman como descripción. Para crear un buddy con una de ellas, usa `/buddy-pro-new`.
 
+## Idioma
+
+El menú, los mensajes y las frases de los buddies están en español e inglés. En `auto` (por defecto) buddy-pro usa el `language` configurado en Claude Code; si no hay ninguno, el idioma de tu sistema; y si no, inglés. Cualquier idioma que no sea español se muestra en inglés.
+
+Para elegirlo tú, pon **Language / Idioma** en `es` o `en` en `/config`. Si cambias el idioma de Claude Code, ejecuta `/reload-plugins`.
+
 ## Cómo sale la rareza
 
 Cada buddy recibe cinco stats (Depurar, Paciencia, Caos, Sabiduría, Sarcasmo), cada una tirada de 1 a 100 por el código. Su **detalle** (0 a 20) se mide del propio dibujo: más caracteres distintos y más líneas puntúan más.
@@ -127,6 +134,7 @@ El buddy aparece a la derecha de la barra de texto donde Claude Code tiene sitio
 
 - Es un acompañante, no una herramienta: nunca edita archivos ni ejecuta comandos.
 - Las reacciones ven tus mensajes y las respuestas finales de Claude, no las llamadas a herramientas ni el contenido de los archivos.
+- La interfaz solo está en español e inglés. Añadir otro idioma es una buena primera contribución.
 - El dibujo lo hace un modelo, así que la calidad varía. Prueba la misma descripción otra vez para obtener otro.
 - Se guardan hasta 50 buddies; los más antiguos se descartan.
 
