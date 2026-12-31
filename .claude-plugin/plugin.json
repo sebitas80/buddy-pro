@@ -1,6 +1,6 @@
 {
   "name": "buddy-pro",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Create custom terminal buddies by describing them: the description only draws the look, rarity comes from stats and detail. / Crea buddies personalizados describiéndolos: la descripción solo dibuja el aspecto, la rareza sale de las stats y el detalle.",
   "author": {
     "name": "sebitas80"

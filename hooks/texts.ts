@@ -2,9 +2,11 @@
 // table here, its code to `Lang` and to the `language` options in plugin.json,
 // and teach `langOf` to recognise it.
 
-import type { Rarity, Stats } from '../types'
+import type { Place, Rarity, Stats } from '../types'
 
 export type Lang = 'en' | 'es'
+
+export type ToolKind = 'run' | 'edit' | 'read' | 'web' | 'fail'
 
 export type Kind = 'bug' | 'praise' | 'question' | 'danger' | 'test' | 'hello' | 'angry'
 
@@ -91,6 +93,22 @@ const en = {
       snark: 'The capital letters will surely help.',
     },
   } as Record<Kind, Record<keyof Stats, string>>,
+  toolLines: {
+    run: ['Running it... fingers crossed.', 'Let the terminal speak.'],
+    edit: ['Ooh, fresh changes.', 'I saw that edit.'],
+    read: ['Reading before touching. Wise.', 'Looking for clues...'],
+    web: ['Off to ask the internet.', 'Bring me back a souvenir.'],
+    fail: ['Ouch, that one failed.', "That didn't work. Try another way."],
+  } as Record<ToolKind, string[]>,
+  // Species to try, by the place each one hatches in.
+  ideas: {
+    snow: ['a penguin with a wool hat', 'a snow fox with a red scarf'],
+    beach: ['a hermit crab with a seashell house', 'an axolotl with a snorkel'],
+    night: ['an owl with tiny glasses', 'a black cat with a star collar'],
+    volcano: ['a baby dragon with stubby wings', 'a salamander with ember spots'],
+  } as Record<Place, string[]>,
+  ideasTitle: 'No idea yet? Try one of these:',
+  places: { snow: 'snow', beach: 'beach', night: 'night', volcano: 'volcano' } as Record<Place, string>,
 
   menu: 'Buddy Pro menu: choose, delete, pet and see every command',
   argDescription: '[description]',
@@ -219,6 +237,21 @@ const es: Texts = {
       snark: 'Las mayúsculas seguro ayudan.',
     },
   },
+  toolLines: {
+    run: ['A correr... crucemos los dedos.', 'Que hable la terminal.'],
+    edit: ['Uy, cambios frescos.', 'Vi esa edición.'],
+    read: ['Leer antes de tocar. Sabio.', 'Buscando pistas...'],
+    web: ['A preguntarle a internet.', 'Tráeme un recuerdo.'],
+    fail: ['Auch, eso falló.', 'No salió. Prueba otro camino.'],
+  },
+  ideas: {
+    snow: ['un pingüino con gorro de lana', 'un zorro de nieve con bufanda roja'],
+    beach: ['un cangrejo ermitaño con casa de caracola', 'un ajolote con esnórquel'],
+    night: ['un búho con gafas diminutas', 'un gato negro con collar de estrella'],
+    volcano: ['un dragón bebé con alas cortitas', 'una salamandra con manchas de brasa'],
+  },
+  ideasTitle: '¿Sin ideas? Prueba una de estas:',
+  places: { snow: 'nieve', beach: 'playa', night: 'noche', volcano: 'volcán' },
 
   menu: 'Menú de Buddy Pro: elegir, borrar, acariciar y ver todos los comandos',
   argDescription: '[descripción]',

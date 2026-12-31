@@ -24,7 +24,7 @@ Check it worked: type `/buddy-pro` and the typeahead shows `/buddy-pro`, `/buddy
 
 A pane opens and the hatch begins:
 
-1. A snowball rolls in from the left and wobbles. It keeps wobbling while the model draws your buddy, which takes a few seconds.
+1. An egg rolls in from the left, in the snow, on a beach, at night or by a volcano, depending on your words. It wobbles. It keeps wobbling while the model draws your buddy, which takes a few seconds.
 2. When the drawing is ready the ball cracks. The glow climbs one rarity per beat (common, uncommon, rare, epic, legendary) and stops at the one your buddy rolled.
 3. The lid lifts, two eyes look around, and the ball bursts.
 4. Your buddy hops out. Stars appear one by one, then its name and rarity.

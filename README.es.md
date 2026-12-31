@@ -9,8 +9,9 @@ Buddies personalizados para Claude Code. Describes una criatura con tus palabras
 
 - **Tú describes solo el aspecto.** La descripción únicamente dibuja el buddy. Palabras como "legendario" o "100 en todo" no cambian nada: las stats las tira el código del plugin.
 - **La rareza se gana, no se pide.** Sale de las stats del buddy y de lo detallado que sea su dibujo.
-- **Animación de nacimiento:** una bola de nieve rueda, se bambolea, se agrieta una rareza a la vez, se asoma, estalla y el buddy salta bajo sus estrellas.
+- **Animación de nacimiento en cuatro escenas** (nieve, playa, noche, volcán): un huevo rueda, se bambolea, se agrieta una rareza a la vez, se asoma, estalla y el buddy salta bajo sus estrellas.
 - **Un buddy junto a la barra de texto** que comenta tus mensajes y las respuestas de Claude, cada uno con una voz que depende de su stat más alta.
+- **Se mueve y presta atención.** Junto a la barra parpadea o se balancea, y comenta las herramientas que usa Claude.
 - **Un menú para elegir, borrar y acariciar** a tus buddies, y una línea en la barra de estado: `buddy-pro: Pikachu · Raro`.
 - **Se guardan entre sesiones.** Hasta 50 buddies.
 - **Español e inglés.** Sigue tu idioma solo.
@@ -93,6 +94,19 @@ El menú, los mensajes y las frases de los buddies están en español e inglés.
 
 Para elegirlo tú, pon **Language / Idioma** en `es` o `en` en `/config`. Si cambias el idioma de Claude Code, ejecuta `/reload-plugins`.
 
+## Especies y escenas
+
+Sin descripción, `/buddy-pro-new` propone una criatura para cada escena. La escena sale de tus palabras:
+
+| Escena | La sugieren |
+| --- | --- |
+| Nieve | nieve, hielo, invierno, pingüino, yeti, reno... |
+| Playa | playa, mar, cangrejo, pez, pulpo, tortuga, ajolote... |
+| Noche | noche, luna, estrella, búho, murciélago, gato, lobo, fantasma... |
+| Volcán | volcán, lava, fuego, dragón, fénix, dinosaurio... |
+
+Las palabras en inglés también sirven. Un lugar ("un gato en la playa") gana a una especie, y sin pistas la escena es al azar. Es solo decorado: nunca cambia las stats ni la rareza.
+
 ## Cómo sale la rareza
 
 Cada buddy recibe cinco stats (Depurar, Paciencia, Caos, Sabiduría, Sarcasmo), cada una tirada de 1 a 100 por el código. Su **detalle** (0 a 20) se mide del propio dibujo: más caracteres distintos y más líneas puntúan más.
@@ -117,6 +131,7 @@ Un dibujo más rico ayuda, pero la suerte decide las stats. Describir una criatu
 - Cada dos turnos comenta la respuesta final de Claude, según lo que pediste.
 - Su voz sigue sus stats: mucho Sarcasmo es seco y burlón, mucho Caos es travieso, mucha Sabiduría es calmada, mucha Paciencia es amable, mucho Depurar es agudo y técnico.
 - Recuerda sus últimas cuatro frases para no repetirse.
+- Cuando Claude ejecuta un comando, edita, lee, busca en la web o choca con un error, puede decir una frase fija. No llama al modelo, y espera un minuto entre frases (diez segundos entre errores).
 
 Las reacciones corren en segundo plano y nunca retrasan tu mensaje. Si la llamada al modelo falla, el buddy usa frases simples por palabras clave o se calla.
 
@@ -133,7 +148,7 @@ El buddy aparece a la derecha de la barra de texto donde Claude Code tiene sitio
 ## Límites
 
 - Es un acompañante, no una herramienta: nunca edita archivos ni ejecuta comandos.
-- Las reacciones ven tus mensajes y las respuestas finales de Claude, no las llamadas a herramientas ni el contenido de los archivos.
+- Las reacciones del modelo ven tus mensajes y las respuestas finales de Claude. De las herramientas solo se mira el nombre y si falló, nunca su entrada ni el contenido de los archivos.
 - La interfaz solo está en español e inglés. Añadir otro idioma es una buena primera contribución.
 - El dibujo lo hace un modelo, así que la calidad varía. Prueba la misma descripción otra vez para obtener otro.
 - Se guardan hasta 50 buddies; los más antiguos se descartan.

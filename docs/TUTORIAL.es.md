@@ -24,7 +24,7 @@ Comprueba que funcionó: escribe `/buddy-pro` y el autocompletado muestra `/budd
 
 Se abre un panel y empieza el nacimiento:
 
-1. Una bola de nieve rueda desde la izquierda y se bambolea. Sigue bamboleándose mientras el modelo dibuja tu buddy, lo que tarda unos segundos.
+1. Un huevo rueda desde la izquierda, en la nieve, en una playa, de noche o junto a un volcán, según tus palabras. Se bambolea. Sigue bamboleándose mientras el modelo dibuja tu buddy, lo que tarda unos segundos.
 2. Cuando el dibujo está listo, la bola se agrieta. El brillo sube una rareza por golpe (común, poco común, raro, épico, legendario) y se detiene en la que le tocó a tu buddy.
 3. La tapa se levanta, dos ojos miran alrededor y la bola estalla.
 4. Tu buddy salta fuera. Aparecen las estrellas una a una, y luego su nombre y su rareza.
