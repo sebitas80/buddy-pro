@@ -14,7 +14,7 @@ To try a change locally, run Claude Code with the folder loaded:
 claude --plugin-dir /path/to/buddy-pro
 ```
 
-Check it before sending: `claude plugin validate /path/to/buddy-pro`.
+Check it before sending: `claude plugin validate /path/to/buddy-pro` and `claude plugin test /path/to/buddy-pro`.
 
 ## Español
 
@@ -30,4 +30,4 @@ Para probar un cambio en local, abre Claude Code con la carpeta cargada:
 claude --plugin-dir /ruta/a/buddy-pro
 ```
 
-Compruébalo antes de enviarlo: `claude plugin validate /ruta/a/buddy-pro`.
+Compruébalo antes de enviarlo: `claude plugin validate /ruta/a/buddy-pro` y `claude plugin test /ruta/a/buddy-pro`.
